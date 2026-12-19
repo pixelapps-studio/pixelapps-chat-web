@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.19.2](https://github.com/stoatchat/for-web/compare/stoat-for-web-v0.19.1...stoat-for-web-v0.19.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* fall back to image/video for special embeds without a player ([#1924](https://github.com/stoatchat/for-web/issues/1924)) ([de28fcd](https://github.com/stoatchat/for-web/commit/de28fcdfeaaae77f07fbd40037be8e420480ad79))
+* Few small audio context bugs ([#1921](https://github.com/stoatchat/for-web/issues/1921)) ([9ae488d](https://github.com/stoatchat/for-web/commit/9ae488d6850adbe26c34ab0644f94add78885455))
+* some embed links fail to be called properly. ([de28fcd](https://github.com/stoatchat/for-web/commit/de28fcdfeaaae77f07fbd40037be8e420480ad79))
+* titlebar update indicator bleeding through on web ([#1920](https://github.com/stoatchat/for-web/issues/1920)) ([1ed6f2b](https://github.com/stoatchat/for-web/commit/1ed6f2bc3e5303f78c98092b0049005638ccf4d2))
+
 ## [0.19.1](https://github.com/stoatchat/for-web/compare/stoat-for-web-v0.19.0...stoat-for-web-v0.19.1) (2026-12-17)
 
 
