@@ -328,9 +328,12 @@ const Config: SettingsConfiguration<{ server: Server }> = {
               },
               icon: <MdCampaign {...iconSize(20)} />,
               title: <Trans>What's New</Trans>,
+              // Stoat's changelog, about stoat.chat
+              hidden: true,
             },
             {
-              href: "https://github.com/stoatchat",
+              // AGPL-3.0: the source of this modified client
+              href: "https://github.com/pixelapps-studio/pixelapps-chat-web",
               icon: <MdMemory {...iconSize(20)} />,
               title: <Trans>Source Code</Trans>,
             },
@@ -343,6 +346,7 @@ const Config: SettingsConfiguration<{ server: Server }> = {
               href: "https://ko-fi.com/stoatchat",
               icon: <MdCoffee {...iconSize(20)} />,
               title: <Trans>Donate</Trans>,
+              hidden: true,
             },
             {
               id: "logout",
