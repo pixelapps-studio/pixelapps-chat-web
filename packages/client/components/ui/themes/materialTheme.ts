@@ -175,9 +175,14 @@ function generateMaterialYouScheme(
       break;
   }
 
+  // Light mode with the PixelApps accent uses PixelApps Blue itself as primary
+  // (white on #4352FF is 5.4:1). Dark mode keeps Material's lighter tone, like
+  // the website's light buttons on navy, so links stay readable.
+  const pixelAppsBlue = !darkMode && accent.toUpperCase() === "#4352FF";
+
   return {
-    primary: hexFromArgb(scheme.primary),
-    "on-primary": hexFromArgb(scheme.onPrimary),
+    primary: pixelAppsBlue ? "#4352FF" : hexFromArgb(scheme.primary),
+    "on-primary": pixelAppsBlue ? "#FFFFFF" : hexFromArgb(scheme.onPrimary),
     "primary-container": hexFromArgb(scheme.primaryContainer),
     "on-primary-container": hexFromArgb(scheme.onPrimaryContainer),
     secondary: hexFromArgb(scheme.secondary),

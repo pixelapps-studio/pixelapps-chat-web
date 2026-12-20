@@ -76,8 +76,9 @@ const Hero = styled("section", {
     overflow: "hidden",
     padding: "clamp(32px, 4vw, 62px)",
     color: "#fff",
+    // PixelApps navy, lifted slightly towards the brand blue at the top
     background:
-      "linear-gradient(145deg, #33294b 0%, #262038 62%, #211b31 100%)",
+      "linear-gradient(145deg, #10154a 0%, #080a24 55%, #05060f 100%)",
     borderRadius: "clamp(28px, 3vw, 48px)",
 
     "@media (max-width: 980px)": {
@@ -504,7 +505,8 @@ export function AuthPage(props: { children: JSX.Element }) {
       <Titlebar />
       <Page>
         <Hero>
-          <Brand aria-hidden="true">
+          {/* The hero is always dark, so its logo is always white */}
+          <Brand aria-hidden="true" style={{ "--pixelapps-logo": "#FFFFFF" }}>
             <Wordmark />
           </Brand>
           <AppUpsell />
