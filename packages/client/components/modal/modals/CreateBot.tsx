@@ -57,16 +57,16 @@ export function CreateBotModal(
         <Column>
           <Text>
             <Trans>
-              By creating this bot, you agree to the{" "}
+              By creating this bot, you agree to the PixelApps{" "}
               <a
-                href="https://stoat.chat/legal/community-guidelines"
+                href="https://pixelapps.com.au/terms"
                 target="_blank"
                 rel="noreferrer"
                 style={{
                   color: "var(--md-sys-color-primary)",
                 }}
               >
-                <Trans>Community Guidelines</Trans>
+                <Trans>Terms</Trans>
               </a>
               .
             </Trans>

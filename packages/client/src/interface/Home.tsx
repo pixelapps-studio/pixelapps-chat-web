@@ -116,7 +116,7 @@ export function HomePage() {
           <Wordmark
             class={css({
               width: "160px",
-              fill: "var(--md-sys-color-on-surface)",
+              fill: "var(--pixelapps-logo)",
             })}
           />
         </Column>
@@ -176,16 +176,18 @@ export function HomePage() {
                 </CategoryButton>
               </Match>
             </Switch>
-            <CategoryButton
-              variant="tertiary"
-              onClick={() => window.open("https://ko-fi.com/stoatchat")}
-              description={
-                <Trans>Support the project by donating - thank you!</Trans>
-              }
-              icon={<MdPayments />}
-            >
-              <Trans>Donate to Stoat</Trans>
-            </CategoryButton>
+            <Show when={instance.isStoat}>
+              <CategoryButton
+                variant="tertiary"
+                onClick={() => window.open("https://ko-fi.com/stoatchat")}
+                description={
+                  <Trans>Support the project by donating - thank you!</Trans>
+                }
+                icon={<MdPayments />}
+              >
+                <Trans>Donate to Stoat</Trans>
+              </CategoryButton>
+            </Show>
           </SeparatedColumn>
           <SeparatedColumn>
             <Show when={instance.isStoat}>
@@ -201,23 +203,26 @@ export function HomePage() {
                 <Trans>Discover Stoat</Trans>
               </CategoryButton>
             </Show>
-            <CategoryButton
-              onClick={() =>
-                openModal({
-                  type: "settings",
-                  config: "user",
-                  context: { page: "feedback" },
-                })
-              }
-              description={
-                <Trans>
-                  Let us know how we can improve our app by giving us feedback.
-                </Trans>
-              }
-              icon={<MdRateReview {...iconSize(22)} />}
-            >
-              <Trans>Give feedback on Stoat</Trans>
-            </CategoryButton>
+            <Show when={instance.isStoat}>
+              <CategoryButton
+                onClick={() =>
+                  openModal({
+                    type: "settings",
+                    config: "user",
+                    context: { page: "feedback" },
+                  })
+                }
+                description={
+                  <Trans>
+                    Let us know how we can improve our app by giving us
+                    feedback.
+                  </Trans>
+                }
+                icon={<MdRateReview {...iconSize(22)} />}
+              >
+                <Trans>Give feedback on Stoat</Trans>
+              </CategoryButton>
+            </Show>
             <CategoryButton
               onClick={() => openModal({ type: "settings", config: "user" })}
               description={

@@ -50,7 +50,7 @@ export function MFAEnableTOTPModal(
    * Generate OTP URI
    */
   const uri = () =>
-    `otpauth://totp/Stoat:${props.identifier}?secret=${props.secret}&issuer=Stoat`;
+    `otpauth://totp/PixelApps%20Chat:${props.identifier}?secret=${props.secret}&issuer=PixelApps%20Chat`;
 
   async function onSubmit() {
     try {

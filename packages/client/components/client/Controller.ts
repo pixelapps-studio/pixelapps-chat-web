@@ -539,9 +539,9 @@ export default class ClientController {
         os = "iPadOS";
       }
 
-      friendly_name = `Stoat for Web (${name} on ${os})`;
+      friendly_name = `PixelApps Chat (${name} on ${os})`;
     } else {
-      friendly_name = "Stoat for Web (Unknown Device)";
+      friendly_name = "PixelApps Chat (Unknown Device)";
     }
 
     // Try to login with given credentials

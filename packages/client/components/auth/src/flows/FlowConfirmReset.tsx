@@ -35,7 +35,9 @@ export default function FlowConfirmReset() {
   return (
     <>
       <FlowTitle
-        subtitle={<Trans>Choose a new password for your Stoat account.</Trans>}
+        subtitle={
+          <Trans>Choose a new password for your PixelApps Chat account.</Trans>
+        }
       >
         <Trans>Reset password</Trans>
       </FlowTitle>

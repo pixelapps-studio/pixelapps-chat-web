@@ -42,7 +42,9 @@ export function ClientContext(props: {
 
   let fetchedChangelog = false;
   createEffect(() => {
-    if (!controller.isLoggedIn() || fetchedChangelog) return;
+    // Stoat's "What's new" changelog only applies to stoat.chat
+    if (!instance.isStoat || !controller.isLoggedIn() || fetchedChangelog)
+      return;
     fetchedChangelog = true;
 
     fetchLatestChangelog().then((changelog) => {

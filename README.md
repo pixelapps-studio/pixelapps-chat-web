@@ -1,3 +1,7 @@
+> **PixelApps Chat** is PixelApps' branded build of the Stoat web client, served at https://chat.apps.pixelapps.com.au.
+> The `pixelapps` branch carries the changes (name, logo, colours, links); each push builds `ghcr.io/pixelapps-studio/pixelapps-chat-web`.
+> Licensed AGPL-3.0, like upstream [stoatchat/for-web](https://github.com/stoatchat/for-web).
+
 <div align="center">
 <h1>
   Stoat Frontend

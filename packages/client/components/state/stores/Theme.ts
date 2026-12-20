@@ -134,9 +134,10 @@ export class Theme extends AbstractStore<"theme", TypeTheme> {
       preset: "you",
       mode: "system",
 
-      m3Accent: "#5470ec",
+      // PixelApps Blue; "fidelity" keeps the primary colour close to it
+      m3Accent: "#4352FF",
       m3Contrast: 0.0,
-      m3Variant: "tonal_spot",
+      m3Variant: "fidelity",
 
       interfaceFont: "Inter",
       monospaceFont: "Fira Code",
@@ -165,7 +166,13 @@ export class Theme extends AbstractStore<"theme", TypeTheme> {
       data.m3Contrast = input.m3Contrast;
     }
 
+    // Settings saved with Stoat's untouched defaults move to the PixelApps defaults
+    const untouchedStoatDefaults =
+      input.m3Accent?.toLowerCase() === "#5470ec" &&
+      input.m3Variant === "tonal_spot";
+
     if (
+      !untouchedStoatDefaults &&
       input.m3Accent &&
       input.m3Accent.match(/#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})/)
     ) {
@@ -173,6 +180,7 @@ export class Theme extends AbstractStore<"theme", TypeTheme> {
     }
 
     if (
+      !untouchedStoatDefaults &&
       [
         "monochrome",
         "neutral",

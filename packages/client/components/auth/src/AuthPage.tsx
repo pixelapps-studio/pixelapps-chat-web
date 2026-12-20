@@ -30,7 +30,6 @@ import Wordmark from "../../../public/assets/web/wordmark.svg?component-solid";
 import { AppUpsell } from "./AppUpsell";
 import { BubbleMood, BubbleProvider, FlowBase, FlowBubble } from "./flows/Flow";
 
-import Bluesky from "./flows/bluesky.svg?component-solid";
 import GitHub from "./flows/github.svg?component-solid";
 
 const root = css({
@@ -104,7 +103,7 @@ const Brand = styled("div", {
     "& svg": {
       width: "100%",
       height: "auto",
-      fill: "currentColor",
+      fill: "var(--pixelapps-logo)",
     },
   },
   variants: {
@@ -541,7 +540,7 @@ export function AuthPage(props: { children: JSX.Element }) {
                 fallback={
                   <>
                     <span>
-                      <Trans>New to Stoat?</Trans>
+                      <Trans>New to PixelApps Chat?</Trans>
                     </span>
                     <A href="/login/create">
                       <Trans>Create account</Trans>
@@ -633,30 +632,24 @@ export function AuthPage(props: { children: JSX.Element }) {
 
           <Footer>
             <nav aria-label="Legal">
-              <a href="https://stoat.chat/terms" target="_blank">
+              <a href="https://pixelapps.com.au/terms" target="_blank">
                 <Trans>Terms</Trans>
               </a>
-              <a href="https://stoat.chat/privacy" target="_blank">
+              <a href="https://pixelapps.com.au/privacy" target="_blank">
                 <Trans>Privacy</Trans>
               </a>
-              <a href="https://support.stoat.chat/" target="_blank">
+              <a href="https://pixelapps.com.au/contact" target="_blank">
                 <Trans>Help</Trans>
               </a>
             </nav>
-            <Socials aria-label="Social links">
+            <Socials aria-label="Source code">
+              {/* AGPL-3.0: the source of this modified client */}
               <a
-                href="https://github.com/stoatchat"
+                href="https://github.com/pixelapps-studio/pixelapps-chat-web"
                 target="_blank"
-                aria-label="GitHub"
+                aria-label="Source code on GitHub"
               >
                 <GitHub width={20} height={20} />
-              </a>
-              <a
-                href="https://bsky.app/profile/stoat.chat"
-                target="_blank"
-                aria-label="Bluesky"
-              >
-                <Bluesky width={20} height={20} />
               </a>
             </Socials>
           </Footer>

@@ -59,16 +59,16 @@ export function CreateServerModal(
         <Column>
           <Text>
             <Trans>
-              By creating this server, you agree to the{" "}
+              By creating this server, you agree to the PixelApps{" "}
               <a
-                href="https://stoat.chat/legal/community-guidelines"
+                href="https://pixelapps.com.au/terms"
                 target="_blank"
                 rel="noreferrer"
                 style={{
                   color: "var(--md-sys-color-primary)",
                 }}
               >
-                <Trans>Community Guidelines</Trans>
+                <Trans>Terms</Trans>
               </a>
               .
             </Trans>

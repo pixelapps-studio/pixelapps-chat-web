@@ -44,6 +44,8 @@ export function LoadTheme() {
         }),
         {},
       ),
+      // PixelApps logo: Blue on light, white on dark (never black)
+      "--pixelapps-logo": activeTheme.darkMode ? "#FFFFFF" : "#4352FF",
       // mount Stoat for Web variables
       ...createStoatWebVariables(activeTheme),
       // mount --md-sys-color variables

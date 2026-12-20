@@ -65,6 +65,7 @@ export function Titlebar() {
                 class={css({
                   height: "18px",
                   marginBlockStart: "1px",
+                  fill: "var(--pixelapps-logo)",
                 })}
               />{" "}
               <Show when={import.meta.env.DEV}>

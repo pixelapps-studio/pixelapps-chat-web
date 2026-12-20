@@ -223,7 +223,7 @@ const Config: SettingsConfiguration<{ server: Server }> = {
           ],
         },
         {
-          title: "Stoat",
+          title: "PixelApps Chat",
           entries: [
             {
               id: "bots",
@@ -231,9 +231,11 @@ const Config: SettingsConfiguration<{ server: Server }> = {
               title: <Trans>My Bots</Trans>,
             },
             {
+              // Stoat's feedback page points at Stoat's GitHub and Lounge
               id: "feedback",
               icon: <MdRateReview {...iconSize(20)} />,
               title: <Trans>Feedback</Trans>,
+              hidden: true,
             },
           ],
         },

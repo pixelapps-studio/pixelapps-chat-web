@@ -151,8 +151,7 @@ function GifboxExplainer() {
         </Text>
         <ExplainerBody>
           <Trans>
-            Gifbox is our own GIF service, so you can keep sharing GIFs right
-            here on Stoat.
+            Gifbox is a GIF service, so you can keep sharing GIFs right here.
           </Trans>
         </ExplainerBody>
         <ExplainerActions>
